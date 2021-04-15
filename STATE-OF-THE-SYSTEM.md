@@ -1,1 +1,1 @@
-Our project is implemented 
+`We have successfully implemented our application. It is up and running on Google App Engine.`
