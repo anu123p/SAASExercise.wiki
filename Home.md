@@ -9,7 +9,7 @@ This exercise demonstrates how we have uploaded an image from a browser client a
 
 [Demonstration](https://github.com/anu123p/SAASExercise/wiki/DEMONSTRATION) - Multiple screenshots showing the application up and running on GCP (Google Cloud Platform)
 
-[Explaination](https://github.com/anu123p/SAASExercise/wiki/EXPLANATION) - Details about the code, how it is working, and how you deployed it to GAE
+[Explaination](https://github.com/anu123p/SAASExercise/wiki/EXPLAINATION-OF-APPLICATION) - Details about the code, how it is working, and how you deployed it to GAE
 
 [State of the system](https://github.com/anu123p/SAASExercise/wiki/STATE-OF-THE-SYSTEM) - Included issues (if any)
 
