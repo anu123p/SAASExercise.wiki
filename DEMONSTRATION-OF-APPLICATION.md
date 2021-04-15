@@ -1,6 +1,6 @@
 GAE App URL: 
 
-# Step1: Creating project in Eclipse
+# Step1: Creating java maven project in Eclipse
 ### Application creation in eclipse
 ![](https://github.com/anu123p/SAASExercise/blob/main/images/create_eclipse_proj.jpeg)
 
