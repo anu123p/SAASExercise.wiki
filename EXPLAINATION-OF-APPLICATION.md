@@ -1,7 +1,6 @@
-GAE App URL: 
 
 # Step1: Application creation in eclipse
-**1.Java maven project in Eclipse**
+**1. Java maven project in Eclipse**
 ![](https://github.com/anu123p/SAASExercise/blob/main/images/create_eclipse_proj.jpeg)
 
 
