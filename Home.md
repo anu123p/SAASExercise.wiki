@@ -1,4 +1,4 @@
-# Welcome to Exercise SaaS, CS 651 Web Systems
+# CS 651 Web Systems: Welcome to Exercise SaaS
 
 ## Exercise using Software as a Service: Google Cloud Vision API
 
